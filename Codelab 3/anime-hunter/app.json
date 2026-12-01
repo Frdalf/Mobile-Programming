@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "anime-hunter",
+    "slug": "anime-hunter",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "anime-hunter",
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
+
